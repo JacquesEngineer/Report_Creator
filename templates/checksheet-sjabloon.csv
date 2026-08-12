@@ -1,0 +1,4 @@
+﻿Sectievolgorde;Sectie-ID;Sectienaam;Controlevolgorde;Controlenummer;Controlepunt;Acceptatiecriterium;Werkwijze;Foto verplicht;Opmerking verplicht;Maximaal aantal fotos;Ingeschakeld;Berekening
+1;algemeen;Algemeen;1;1.1;Visuele controle;Geen zichtbare beschadigingen;;Nee;Nee;3;Ja;
+1;algemeen;Algemeen;2;1.2;Werkplek veilig;Werkplek is schoon en veilig;;Ja;Ja;3;Ja;
+2;elektrisch;Elektrische installatie;1;2.1;Schakelkast;Kast is gesloten en onbeschadigd;;Ja;Ja;5;Ja;

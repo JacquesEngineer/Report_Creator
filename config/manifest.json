@@ -1,0 +1,10 @@
+{
+  "customers": [
+    {"name": "Demo Customer", "file": "demo.json"},
+    {"name": "Friesland Example", "file": "friesland.json"}
+  ],
+  "templates": [
+    {"name": "Tunnel Maintenance", "file": "tunnel-maintenance.json"},
+    {"name": "Generic Site Inspection", "file": "generic-site.json"}
+  ]
+}

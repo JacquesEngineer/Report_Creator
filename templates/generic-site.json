@@ -1,0 +1,1 @@
+{"name":"Generic Site Inspection","version":"1.0.0","sections":[{"title":"Site checks","description":"Reusable starter section.","checks":[{"code":"GEN-001","title":"Site condition acceptable","description":"Check cleanliness, access and visible defects."},{"code":"GEN-002","title":"Documentation available","description":"Verify permits, drawings and maintenance records."}]}]}

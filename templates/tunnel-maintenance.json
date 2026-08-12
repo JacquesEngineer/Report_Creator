@@ -1,0 +1,14 @@
+{
+  "name":"Tunnel Maintenance",
+  "version":"1.0.0",
+  "sections":[
+    {"title":"General condition","description":"Initial visual and safety checks.","checks":[
+      {"code":"TUN-001","title":"Work area is safe and accessible","description":"Verify access routes, lighting and barriers."},
+      {"code":"TUN-002","title":"No visible water ingress","description":"Inspect walls, ceilings, joints and technical rooms."}
+    ]},
+    {"title":"Electrical and control systems","description":"Operational checks for tunnel systems.","checks":[
+      {"code":"TUN-101","title":"Control cabinet condition","description":"Check cleanliness, damage, labels and warning indicators."},
+      {"code":"TUN-102","title":"Emergency lighting operational","description":"Record defects and attach photos where needed."}
+    ]}
+  ]
+}
