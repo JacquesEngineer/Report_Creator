@@ -1,4 +1,4 @@
-# Inspectie Studio v7
+# Inspectie Studio v8
 
 Nederlandstalige, statische checksheetbouwer voor GitHub Pages. Geen buildstap, server of database nodig.
 
@@ -36,3 +36,16 @@ U kunt de checklist ook volledig in de visuele editor maken, zonder Excel.
 
 ## Browser/camera note
 Tablet camera capture requires the exported HTML to be opened from GitHub Pages or another HTTPS website. Opening directly inside a ZIP is not supported.
+
+### Herstelwerkzaamheden per sectie
+Elke sectie in de gegenereerde inspectie bevat onderaan een veld **Benodigde herstelwerkzaamheden / actiepunten**. Dit veld wordt automatisch gevuld vanuit de controlepunten die in diezelfde sectie als **Afwijking** zijn gemarkeerd. Het checknummer, de naam en de ingevulde opmerking worden samengevoegd tot de actielijst. **N.v.t.** wordt genegeerd. Bij een volledig gecontroleerde sectie zonder afwijkingen wordt automatisch vermeld dat geen herstelwerkzaamheden vereist zijn. De tekst blijft handmatig aanpasbaar en kan met **Opnieuw vullen vanuit afwijkingen** opnieuw automatisch worden opgebouwd. De inhoud wordt meegenomen in opslaan/openen en Word/PDF-uitvoer.
+
+
+## N.v.t. in rapporten
+
+Wanneer een controlepunt als **N.v.t.** wordt gemarkeerd, blijft die keuze opgeslagen in de inspectie maar wordt het controlepunt niet opgenomen in Word- of PDF/print-rapporten. Verplichte foto/opmerking-regels worden voor N.v.t. niet toegepast.
+
+
+## Sectie 1 — automatisch overzicht
+
+Sectie **1. Overzicht** is gereserveerd en wordt door de toepassing automatisch opgebouwd uit alle inspectiesecties vanaf sectie 2. De gebruiker kan in deze sectie geen status selecteren, opmerkingen typen of andere gegevens invullen. Per sectie toont het overzicht de actuele status, het aantal afwijkingen en de herstelwerkzaamheden/actiepunten. De status verandert automatisch naar **Niet gecontroleerd**, **Deels gecontroleerd**, **OK**, **Afwijking** of **N.v.t.** op basis van de onderliggende controles. CSV-import, JSON-projecten en oudere opgeslagen projecten worden automatisch genormaliseerd zodat echte inspectiesecties bij sectie 2 beginnen. Een oude sectie 1 met de naam Managementsamenvatting/Overzicht wordt vervangen door het nieuwe gegenereerde overzicht.

@@ -1,3 +1,25 @@
+
+## 2026-08-13 — Automatisch hoofdoverzicht
+- Sectie 1 is nu altijd een automatisch, alleen-lezen overzicht van alle secties vanaf 2.
+- Overzicht toont status, aantal afwijkingen en herstelwerkzaamheden per sectie.
+- Sectie 1 bevat geen invoervelden of selecteerbare statussen.
+- Bestaande projecten/CSV's worden genormaliseerd zodat inspectiesecties vanaf 2 starten.
+- Oude Managementsamenvatting/Overzicht-sectie 1 wordt vervangen door het gegenereerde overzicht.
+## 2026-08-12 - Automatische herstelwerkzaamheden
+
+- Het veld **Benodigde herstelwerkzaamheden / actiepunten** per sectie wordt automatisch opgebouwd uit alle controlepunten met status **Afwijking**.
+- Controlepunten met **N.v.t.** worden niet in de automatische herstelwerkzaamheden opgenomen.
+- Checknummer, controlepunt en ingevulde opmerking worden overgenomen; bij schijfruimte wordt ook het berekende gebruikte percentage meegenomen.
+- Zodra een sectie volledig is gecontroleerd zonder afwijkingen, wordt automatisch vastgelegd dat geen herstelwerkzaamheden vereist zijn.
+- De automatisch gegenereerde tekst blijft handmatig bewerkbaar. Met **Opnieuw vullen vanuit afwijkingen** kan de automatische inhoud worden hersteld.
+- De actiepunten blijven onderdeel van opslaan/openen en Word/PDF-uitvoer.
+
+# Latest update
+
+- Checks marked **N.v.t.** are excluded from Word and PDF/print reports.
+- N.v.t. checks no longer require mandatory comments or photos during report validation.
+- N.v.t. remains visible in the inspection form and is still saved/restored with the inspection.
+
 ## 3.2.2
 
 - Changed disk-space checks to enter **Total** and **Used** space.
@@ -53,3 +75,8 @@
 - Added a safe fallback to the original image when canvas resizing is unavailable.
 - Added visible upload status and per-file error handling.
 - Preserved photo previews, JSON save/restore, Word export and print/PDF output.
+
+## Section corrective actions
+- Added a "Benodigde herstelwerkzaamheden / actiepunten" field at the end of every inspection section.
+- Section action text is autosaved, included in JSON backups/restores, and included in Word/PDF output.
+- Existing Total + Used disk-space percentage calculation remains supported.
