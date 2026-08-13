@@ -49,3 +49,7 @@ Wanneer een controlepunt als **N.v.t.** wordt gemarkeerd, blijft die keuze opges
 ## Sectie 1 — automatisch overzicht
 
 Sectie **1. Overzicht** is gereserveerd en wordt door de toepassing automatisch opgebouwd uit alle inspectiesecties vanaf sectie 2. De gebruiker kan in deze sectie geen status selecteren, opmerkingen typen of andere gegevens invullen. Per sectie toont het overzicht de actuele status, het aantal afwijkingen en de herstelwerkzaamheden/actiepunten. De status verandert automatisch naar **Niet gecontroleerd**, **Deels gecontroleerd**, **OK**, **Afwijking** of **N.v.t.** op basis van de onderliggende controles. CSV-import, JSON-projecten en oudere opgeslagen projecten worden automatisch genormaliseerd zodat echte inspectiesecties bij sectie 2 beginnen. Een oude sectie 1 met de naam Managementsamenvatting/Overzicht wordt vervangen door het nieuwe gegenereerde overzicht.
+
+## Section 1 overview behavior
+
+Section 1 is an automatically generated, read-only overview. All inspection controls start at Section 2. The OK, Afwijking and N.v.t. buttons in Sections 2 and higher are fully interactive.

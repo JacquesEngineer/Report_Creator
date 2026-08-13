@@ -1,3 +1,11 @@
+# Changelog
+
+## v8.1 - Section controls fix
+
+- Fixed a generated JavaScript escaping error that prevented OK / Afwijking / N.v.t. buttons from responding in Sections 2 and higher.
+- Section 1 Overzicht remains read-only and automatic.
+- Section 2+ controls, comments, photos, disk-space fields and corrective-action generation remain interactive.
+
 
 ## 2026-08-13 — Automatisch hoofdoverzicht
 - Sectie 1 is nu altijd een automatisch, alleen-lezen overzicht van alle secties vanaf 2.
